@@ -5,4 +5,6 @@ A link for other pages is marked [like this](https://github.com/christianpfitzne
 First of all, you have to install the [Android Studio](https://developer.android.com/studio/). Java is also needed and should be downloaded as well ([Java](https://www.oracle.com/technetwork/java/javase/downloads/index.html)). Here you have to choose the rigth download for your operating system.
 
 #### Java 
-Controlle if the path for Java is deposited in the operating system. For this go to _Start > Control Panel > System > Advanced System Settings > Environment Variables System Variables > Path_ if the path don't exist update it with the path of the Java folder (C:\Program Files\Java\jdk1.8.0_191).
+Controlle if the path for Java is deposited in the operating system. For this go to <p>
+_Start > Control Panel > System > Advanced System Settings > Environment Variables System Variables > Path_
+<p> if the path don't exist update it with the path of the Java folder (C:\Program Files\Java\jdk1.8.0_191).
