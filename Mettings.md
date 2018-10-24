@@ -1,7 +1,7 @@
 Overview of the main contents of the weekly meeting and other documents
 ## Metting Oct 24, 2018
-Lukas: Probleme bei der Steuerung vom Kubuci mit Controller<p>
-Simon: virtuelle Maschine unterstützt Realsense (Kamera) nicht<p>
+Lukas: Probleme bei der Steuerung vom Kubuci mit Controller
+<p>Simon: virtuelle Maschine unterstützt Realsense (Kamera) nicht<p>
 Gazebo eingerichtet
 Knoten: Die Daten (Sensordaten) vom Controller werden übersetzt in geometrische Daten, damit die Turtlesim per Controller läuft
 Im Borad heißt der Ordner ohm_coffee
