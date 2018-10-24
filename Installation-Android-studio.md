@@ -14,4 +14,4 @@ _Start > Control Panel > System > Advanced System Settings > Environment Variabl
 #### Erros
 Should an error occur that is approximately like this __gradle project sync failed. Basic functionality__ then the SDK works not good. For this go in AndSt to <p>_File > Settings > Appearance & Behavior > System Settings > Android SDK_ <p>and download everything from **SDK Plattforms** and **SDK Tools**. That can take a few hours.
 
-![image](C:\Users\angel\Documents\TH\WS18_19\Projekt\App)
+![image](https://user-images.githubusercontent.com/44081288/47433098-faa9bd00-d79f-11e8-8937-28147b8ea1a9.JPG)
