@@ -7,10 +7,10 @@ Knoten: Die Daten (Sensordaten) vom Controller werden übersetzt in geometrische
 Im Borad heißt der Ordner ohm_coffee<p>
 
 ### Zielsetzung bis zum 31.10.2018
--10 min Kurs GitHub und SSH
-Angelika: weitere Schritte in Android Studio und  "Installation" von Android Studio in Wiki beschreiben
-Daniel: weitere Schritte mit Gazebo 
-Simon: weiter mit Realsense 
+* 10 min Kurs GitHub und SSH
+*Angelika: weitere Schritte in Android Studio und  "Installation" von Android Studio in Wiki beschreiben
+*Daniel: weitere Schritte mit Gazebo 
+*Simon: weiter mit Realsense 
 Lukas: cmd topic über launchfile änderbar machen
-Überlegung Kaffeemaschine
-•Christian: Ubuntu für die Arbeitsgruppe eingerichtet
+*Überlegung Kaffeemaschine
+*Christian: Ubuntu für die Arbeitsgruppe eingerichtet
