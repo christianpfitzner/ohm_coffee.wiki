@@ -1,5 +1,5 @@
 Overview of the main contents of the weekly meeting and other documents
-### Metting Oct 24, 2018
+## Metting Oct 24, 2018
 Lukas: Probleme bei der Steuerung vom Kubuci mit Controller<p>
 Simon: virtuelle Maschine unterstützt Realsense (Kamera) nicht<p>
 Gazebo eingerichtet<p>
@@ -14,7 +14,19 @@ Im Borad heißt der Ordner ohm_coffee<p>
 * Lukas: cmd topic über launchfile änderbar machen
 * Überlegung Kaffeemaschine
 * Christian: Ubuntu für die Arbeitsgruppe eingerichtet
-### Metting Oct 10, 2018
+## Metting Oct 17, 2018
+* Zeit und Besprechungen in Wiki
+* eine andere Kaffeemaschine bestellen, da alte zu schwer und zu viel Leistung braucht
+* Kamera wurde an Simon übergeben
+* Odometrie Thema hat Daniel erhalten 
+
+#### Zielsetzung bis zum 24.10.2018
+* Simon: Kamera in Betrieb nehmen, GitHub
+* Daniel: Odometrie mit ROS Knoten 
+* Lukas: Kubuci mit Controller (PS3) ansteuern
+* Angelika: Android Studio in betrieb nehmen und "Hello World"
+
+## Metting Oct 10, 2018
 Ziel des Projektes: Kaffee sollte beim Besteller ankommen (autonomes fahren)
 #### Dokumentation: 
 * Google Drive (Lukas)
