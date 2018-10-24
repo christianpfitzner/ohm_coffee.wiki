@@ -11,7 +11,11 @@ Im Borad heißt der Ordner ohm_coffee<p>
 *Angelika: weitere Schritte in Android Studio und  "Installation" von Android Studio in Wiki beschreiben
 
 *Daniel: weitere Schritte mit Gazebo 
+
 *Simon: weiter mit Realsense 
-Lukas: cmd topic über launchfile änderbar machen
+
+*Lukas: cmd topic über launchfile änderbar machen
+
 *Überlegung Kaffeemaschine
+
 *Christian: Ubuntu für die Arbeitsgruppe eingerichtet
