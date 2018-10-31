@@ -1,4 +1,19 @@
 Overview of the main contents of the weekly meeting and other documents
+## Metting Oct 31, 2018
+* Lukas: Kubuki mit Controller läuft
+* Simon: Kamera läuft, zeigt erste Bilder
+* Daniel: Gazebo weiter bearbeiten
+* Angelika: Bilder in App eingefügt, Doku gemacht
+* zwei Links von Christian für GitHubg [GitHub Einführung](https://rogerdudler.github.io/git-guide/index.de.html) und SHH Link [SHH](https://ubuntuforums.org/showthread.php?t=1656263)
+
+#### Zielsetzung bis zum 6.11.2018
+* Angelika: App aufs Handy laden, Konzept für ohm_coffee App machen
+* Daniel: wie letzte Woche (Vortrag in der nächsten Woche im Projektseminar)
+* Simon: Bilddaten analysieren und die Kamera auf Herz und Nieren testen 
+* Lukas: Simulation um die Kamera zu erweitern, um von den tf-Daten ausgehend die Navigation in Angriff zu nehmen
+* Überlegung Kaffeemaschine
+* Christian: Ubuntu für die Arbeitsgruppe eingerichtet
+
 ## Metting Oct 24, 2018
 * Lukas: Probleme bei der Steuerung vom Kubuci mit Controller
 * Simon: virtuelle Maschine unterstützt Realsense (Kamera) nicht
