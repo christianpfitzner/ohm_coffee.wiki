@@ -4,7 +4,7 @@ Overview of the main contents of the weekly meeting and other documents
 * Simon: Kamera läuft, zeigt erste Bilder
 * Daniel: Gazebo weiter bearbeiten
 * Angelika: Bilder in App eingefügt, Doku gemacht
-* zwei Links von Christian für GitHubg [GitHub Einführung](https://rogerdudler.github.io/git-guide/index.de.html) und SHH Link [SHH](https://ubuntuforums.org/showthread.php?t=1656263)
+* zwei Links von Christian für GitHub [GitHub Einführung](https://rogerdudler.github.io/git-guide/index.de.html) und SHH Link [SHH](https://ubuntuforums.org/showthread.php?t=1656263)
 
 #### Zielsetzung bis zum 6.11.2018
 * Angelika: App aufs Handy laden, Konzept für ohm_coffee App machen
