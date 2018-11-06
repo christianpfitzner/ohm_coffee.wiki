@@ -1,16 +1,15 @@
 Overview of the main contents of the weekly meeting and other documents
 
 ## Meeting Nov 06, 2018
-* Board platt machen, da Kernel nicht funktioniert
+* Board platt machen, da Kernel nicht funktioniert, neu aufsetzten
 * Angelika: Fehlerbehebung bei Android Studio
-* 
+* Lukas: Tutorials bearbeitet
 * Benutzer werden feste Positionen am Schreibtische zugewiesen zugewiesen
 #### Zielsetzung bis zum 14.11.2018
 * Lukas: Board neu aufsetzten
-* Angelika: Sprachbutton und Layout App
-* Daniel:
-* Simon:
- 
+* Angelika: Button und Layout App
+* Daniel: Lokalisierung in Gazebo integrieren
+* Simon: Bilddaten in RVIS einlesen
 
 ## Meeting Oct 31, 2018
 * Lukas: Kubuki mit Controller läuft
