@@ -7,6 +7,8 @@ Overview of the main contents of the weekly meeting and other documents
 * Benutzer werden feste Positionen am Schreibtische zugewiesen zugewiesen
 * Ssh wurde installiert mit ssh nivida@141.75.135.216 und Passwort
 * Zugang zu zwei Computern mit Account erstellt
+* **top** wie Task-Manager 
+
 #### Zielsetzung bis zum 14.11.2018
 * Lukas: Board neu aufsetzten
 * Angelika: Button und Layout App
