@@ -1,5 +1,18 @@
 Overview of the main contents of the weekly meeting and other documents
-## Metting Oct 31, 2018
+
+## Meeting Nov 06, 2018
+* Board platt machen, da Kernel nicht funktioniert
+* Angelika: Fehlerbehebung bei Android Studio
+* 
+* Benutzer werden feste Positionen am Schreibtische zugewiesen zugewiesen
+#### Zielsetzung bis zum 14.11.2018
+* Lukas: Board neu aufsetzten
+* Angelika: Sprachbutton und Layout App
+* Daniel:
+* Simon:
+ 
+
+## Meeting Oct 31, 2018
 * Lukas: Kubuki mit Controller läuft
 * Simon: Kamera läuft, zeigt erste Bilder
 * Daniel: Gazebo weiter bearbeiten
@@ -14,7 +27,7 @@ Overview of the main contents of the weekly meeting and other documents
 * Überlegung Kaffeemaschine
 * Christian: Ubuntu für die Arbeitsgruppe eingerichtet
 
-## Metting Oct 24, 2018
+## Meeting Oct 24, 2018
 * Lukas: Probleme bei der Steuerung vom Kubuci mit Controller
 * Simon: virtuelle Maschine unterstützt Realsense (Kamera) nicht
 *  Daniel: Gazebo eingerichtet
@@ -29,7 +42,7 @@ Overview of the main contents of the weekly meeting and other documents
 * Lukas: cmd topic über launchfile änderbar machen
 * Überlegung Kaffeemaschine
 * Christian: Ubuntu für die Arbeitsgruppe eingerichtet
-## Metting Oct 17, 2018
+## Meeting Oct 17, 2018
 * Zeit und Besprechungen in Wiki
 * eine andere Kaffeemaschine bestellen, da alte zu schwer und zu viel Leistung braucht
 * Kamera wurde an Simon übergeben
@@ -41,7 +54,7 @@ Overview of the main contents of the weekly meeting and other documents
 * Lukas: Kubuci mit Controller (PS3) ansteuern
 * Angelika: Android Studio in betrieb nehmen und "Hello World"
 
-## Metting Oct 10, 2018
+## Meeting Oct 10, 2018
 Ziel des Projektes: Kaffee sollte beim Besteller ankommen (autonomes fahren)
 #### Dokumentation: 
 * Google Drive (Lukas)
@@ -53,7 +66,7 @@ Ziel des Projektes: Kaffee sollte beim Besteller ankommen (autonomes fahren)
 * Wöchentliches Treffen 11:30 KA 640
 * Roboter Kobuki Übergabe am 12.10.2018
 * DC/AC Wandler evtl. bestellen
-* Leistung der Kaffeemaschine überprüfen evtl. Akku bestellend
+* Leistung der Kaffeemaschine überprüfen evtl. Akku bestellen
 * Evtl. neue Kaffeemaschine
 #### Themenaufteilung:
 * Navigation (Antrieb, …) -> Lukas 
