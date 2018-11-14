@@ -1,5 +1,17 @@
 Overview of the main contents of the weekly meeting and other documents
 
+## Meeting Nov 14, 2018
+* Lukas: Kubuki kann mit dem Controller gesteuert werden, Borad neu aufgesetzt
+* Simon: 
+* Daniel: Lokalisierung in Gazebo
+* Angelika: App Button und Layout erstellt
+
+#### Zielsetzung bis zum 21.11.2018
+* Lukas: Navigation bekannte Karte von A nach B 
+* Simon: 
+* Daniel: Lokalisierung in Gazebo
+* Angelika: Netzwerk kommunikation Android informieren. Login oder HandyID. oder MAC Adresse. Feste Position vom schreibtisch, Butto Sprache und Bild Copyright
+
 ## Meeting Nov 06, 2018
 * Board platt machen, da Kernel nicht funktioniert, neu aufsetzten
 * Angelika: Fehlerbehebung bei Android Studio
