@@ -1,5 +1,17 @@
 Overview of the main contents of the weekly meeting and other documents
 
+## Meeting Nov 21, 2018
+* Lukas: Auf Arvis mit Maus Koordinaten eingeben und fährt hin
+* Simon: neu Gazebo aufgespielt
+* Daniel: 
+* Angelika:Kommunikation mit NetBeans erstellt, Textfile speicher Nachricht, MAC-Adresse kann nicht ausgelesen werden, Android-Id
+
+#### Zielsetzung bis zum 28.11.2018
+* Lukas: Kubuki soll fahren 
+* Simon: Kubuki soll fahren 
+* Daniel:  Kubuki soll fahren 
+* Angelika: NetBeans aufs Board, Rosknoten erstellen  
+
 ## Meeting Nov 14, 2018
 * Lukas: Kubuki kann mit dem Controller gesteuert werden
 * Simon:  Board neu aufgesetzt, Sorce für Kamera auf Board installiert
