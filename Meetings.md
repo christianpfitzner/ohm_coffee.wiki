@@ -1,5 +1,17 @@
 Overview of the main contents of the weekly meeting and other documents
 
+## Meeting Nov 28, 2018
+* Lukas: Yaml file erstellt mit Navigationsdaten
+* Simon: Hardware läuft, Versorgung passt
+* Daniel: Grundlegende Navigations Tutorials
+* Angelika: neuer Server über Linux direkt
+
+#### Zielsetzung bis zum 05.12.2018
+* Lukas:verknüpfung der Android-ID mit Navigationsdaten 
+* Simon: Map vom Labor erstellen 
+* Daniel: amcl launch optimieren/bearbeiten  
+* Angelika: Knoten ROS erstellen und FIFO file erstellen
+
 ## Meeting Nov 21, 2018
 * Lukas: Auf Arvis mit Maus Koordinaten eingeben und fährt hin
 * Simon: neu Gazebo aufgespielt
