@@ -1,5 +1,18 @@
 Overview of the main contents of the weekly meeting and other documents
 
+## Meeting Dec 05, 2018
+* Lukas: Publisher und Subscriber in ohm_coffee geschrieben
+* Simon: 
+* Daniel: amcl launch optimieren/bearbeiten
+* Angelika: Publisher und Subscriber in ohm_coffee geschrieben
+
+#### Zielsetzung bis zum 12.12.2018
+* Lukas: Node für Publisher/Subscriber Koordinaten schreiben 
+* Simon: Vermeidung von Kollisionen 
+* Daniel: amcl launch optimieren/bearbeiten
+* Angelika: App zusätzliche Informationen, Lukas Node für Publisher/Subscriber Koordinaten schreiben 
+
+
 ## Meeting Nov 28, 2018
 * Lukas: Yaml file erstellt mit Navigationsdaten
 * Simon: Hardware läuft, Versorgung passt
