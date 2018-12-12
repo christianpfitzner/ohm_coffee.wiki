@@ -1,5 +1,17 @@
 Overview of the main contents of the weekly meeting and other documents
 
+## Meeting Dec 12, 2018
+* Lukas:
+* Simon: 
+* Daniel: Grundlegendes Problem (ROS) behoben, da das falsche Workspace gebaut wurde (wollte Parameter des amcl erst auf meinen Lapopt ändern/optimieren und dann erst am Coffeebot)
+* Angelika:
+
+#### Zielsetzung bis zum 19.12.2018
+* Lukas:
+* Simon:
+* Daniel: amcl launch optimieren/bearbeiten und testen mit RViz
+* Angelika:
+
 ## Meeting Dec 05, 2018
 * Lukas: Publisher und Subscriber in ohm_coffee geschrieben
 * Simon: 
