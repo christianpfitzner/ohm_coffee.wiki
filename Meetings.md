@@ -22,7 +22,7 @@ Overview of the main contents of the weekly meeting and other documents
 * Lukas: Node für Publisher/Subscriber Koordinaten schreiben 
 * Simon: Vermeidung von Kollisionen 
 * Daniel: amcl launch optimieren/bearbeiten
-* Angelika: App zusätzliche Informationen, Lukas Node für Publisher/Subscriber Koordinaten schreiben 
+* Angelika: App zusätzliche Informationen, Lukas Node für Publisher/Subscriber Koordination schreiben 
 
 
 ## Meeting Nov 28, 2018
