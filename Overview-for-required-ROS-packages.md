@@ -1,4 +1,4 @@
-First of all: This project has been created in ROS kinetic, which requires Ubuntu 16.04
+First of all: This project has been created in ROS kinetic, which requires Ubuntu 16.04.
 Check here for ROS: http://wiki.ros.org/ROS
 
 The full installation already contains most of the required packages. The list below shows some additional packages used in this project:
