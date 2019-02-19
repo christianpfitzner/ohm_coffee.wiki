@@ -18,4 +18,4 @@ http://wiki.ros.org/kobuki/Tutorials/Gazebo%20Simulation
 The joy-package allows robot controls via joystick. This package has been used for the mapping part.
 http://wiki.ros.org/joy
 
-Use jstest for calibration: https://github.com/recalbox/recalbox-os/wiki/Teste-deine-Joysticks-mit-jstest-(DE)
+Use jstest for calibration if needed: https://github.com/recalbox/recalbox-os/wiki/Teste-deine-Joysticks-mit-jstest-(DE)
